@@ -1,0 +1,9 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #05010f; font-family: system-ui, sans-serif; color: #f2eaff; }
+canvas { display: block; }
+#hud { position: fixed; top: 16px; left: 0; right: 0; display: flex; justify-content: space-between; padding: 0 24px; font-size: 22px; font-weight: 700; pointer-events: none; }
+#best { opacity: 0.6; font-size: 16px; }
+#overlay { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: rgba(5, 1, 15, 0.55); }
+#overlay.hidden { display: none; }
+#overlay h1 { margin: 0 0 12px; font-size: 56px; letter-spacing: 0.04em; color: #ff4fd8; text-shadow: 0 0 24px #ff4fd8; }
+#overlay p { margin: 4px 0; font-size: 18px; }
+#overlay .hint { opacity: 0.7; font-size: 14px; }
